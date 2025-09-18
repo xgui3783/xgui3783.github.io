@@ -547,12 +547,22 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/examcopedia/</loc>
+		<loc>https://pandamakes.me/tags/css/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/html/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
 	<url>
 		<loc>https://pandamakes.me/tags/javascript/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/joomla/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -572,6 +582,16 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/template/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/examcopedia/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/mysql/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
@@ -583,26 +603,6 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/openshift/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/css/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/html/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/joomla/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/template/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -637,26 +637,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/nodejs/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/express/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/memorycache/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/lru/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/angular/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
@@ -677,16 +657,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/scss/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/material/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/ssl/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
@@ -702,7 +672,32 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/zonejs/</loc>
+		<loc>https://pandamakes.me/tags/scss/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/material/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/nodejs/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/express/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/memorycache/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/lru/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -722,7 +717,7 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/bitshift/</loc>
+		<loc>https://pandamakes.me/tags/zonejs/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -738,6 +733,11 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/yml/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/bitshift/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -787,11 +787,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/hdmi/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/nes/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
@@ -807,12 +802,32 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/hdmi/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/germany/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
 	<url>
 		<loc>https://pandamakes.me/tags/reflection/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/knowledge-post/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/psa/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/webdesign/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -848,21 +863,6 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/lesson-learnt-the-hard-way/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/knowledge-post/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/psa/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/webdesign/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -932,17 +932,17 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/notepad/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/jetpack/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
 	<url>
 		<loc>https://pandamakes.me/tags/wordpress/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/notepad/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
@@ -1117,11 +1117,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/programming/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/imagemagick/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
@@ -1132,17 +1127,22 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/programming/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/jokes/</loc>
+		<lastmod>2025-09-18</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/hacked/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
 	<url>
 		<loc>https://pandamakes.me/tags/twitter/</loc>
-		<lastmod>2025-09-18</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/jokes/</loc>
 		<lastmod>2025-09-18</lastmod>
 	</url>
 	
