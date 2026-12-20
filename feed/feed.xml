@@ -4,12 +4,32 @@
 	<subtitle>web developer, photographer, panda</subtitle>
 	<link href="https://pandamakes.me/feed/feed.xml" rel="self"/>
 	<link href="https://pandamakes.me/"/>
-	<updated>2025-11-24T00:00:00Z</updated>
+	<updated>2026-12-20T00:00:00Z</updated>
 	<id>https://pandamakes.me/</id>
 	<author>
 		<name>panda</name>
 		<email>panda@pandamakes.me</email>
 	</author>
+	
+	<entry>
+		<title>Wow it had been a while</title>
+		<link href="https://pandamakes.me/posts/20261220-life-update/"/>
+		<updated>2026-12-20T00:00:00Z</updated>
+		<id>https://pandamakes.me/posts/20261220-life-update/</id>
+		<content type="html">&lt;p&gt;Wow it had been a while. Life&#39;s changing super fast around us... Let&#39;s see what happened since last post...&lt;/p&gt;
+&lt;h2 id=&quot;using-ai&quot; tabindex=&quot;-1&quot;&gt;using AI &lt;a class=&quot;header-anchor&quot; href=&quot;https://pandamakes.me/posts/20261220-life-update/&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Using claude for coding assistant now. I was skeptical at first, but now a convert.&lt;/p&gt;
+&lt;p&gt;The good: discovering what agents can do feels refreshing. It&#39;s like discovering a new paradigm, and new possibilities. Brainstorming/Explaining/Debugging/Code reviewing had never been simplier and easier.&lt;/p&gt;
+&lt;p&gt;The bad: the (invisible-to-me) negative externalities (dubious morality of training, environmental impacts of training, environmental and social impacts of usage)&lt;/p&gt;
+&lt;p&gt;The ugly: chasing deadline means that, sometimes, I didn&#39;t have to learn things as deeply as I would like, especially during crunch time.&lt;/p&gt;
+&lt;p&gt;One example of the ugly: learning about efficient data structure is one of the things I enjoy mostly. But, during crunch time, I had to ask claude to &amp;quot;implement code to interface with XYZ data structure&amp;quot;. While I fully have the intention of go back and revisit, nevertheless, something feels a loss.&lt;/p&gt;
+&lt;h2 id=&quot;somewhat-ai-related&quot; tabindex=&quot;-1&quot;&gt;(somewhat AI related) &lt;a class=&quot;header-anchor&quot; href=&quot;https://pandamakes.me/posts/20261220-life-update/&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;whole swath of AI related security vulnerabilities being disclosed, and increased incidents of data compromise. This makes me uneasy.&lt;/p&gt;
+&lt;p&gt;I only do &lt;strong&gt;some&lt;/strong&gt; admin as a part of my jobby job, and even then, patching, reporting, more patching ... is wearing me down.&lt;/p&gt;
+&lt;p&gt;Crazy thing is, I&#39;d expect it to get worse, not better.&lt;/p&gt;
+&lt;p&gt;Here is to 2026.&lt;/p&gt;
+</content>
+	</entry>
 	
 	<entry>
 		<title>Setting up nerdfont on new WSL machine</title>
